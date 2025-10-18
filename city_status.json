@@ -1,0 +1,36 @@
+{
+    "city": "Hyderabad",
+    "timestamp": 1760812274.913999,
+    "TrafficController": {
+        "density": 65,
+        "local_action": "Adaptive signals at Hitech City",
+        "status": "Active"
+    },
+    "EnergyGrid": {
+        "balance": 78,
+        "local_action": "Load balancing across IT corridor",
+        "status": "Active"
+    },
+    "WaterReservoir": {
+        "level": 54,
+        "local_action": "Controlled release from Osman Sagar",
+        "status": "Active"
+    },
+    "WasteManagement": {
+        "fill_level": 72,
+        "local_action": "Collection underway in Gachibowli",
+        "status": "Active"
+    },
+    "CityManager": {
+        "synergy_alert": "Moderate — peak energy & traffic demand detected",
+        "directive": "Optimize grid and synchronize signals",
+        "city_status": {
+            "region": "GHMC (Greater Hyderabad Municipal Corporation)",
+            "weather": "Partly Cloudy, 32°C",
+            "population_served": 10000000,
+            "cooperation_level": "High"
+        }
+    }
+}
+
+

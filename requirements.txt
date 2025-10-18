@@ -1,0 +1,4 @@
+streamlit
+pandas
+numpy
+# Include any other libraries your agents use (e.g., spade, simpy, etc.)
